@@ -51,4 +51,4 @@ java -cp src Main
 
 ## 👨‍💻 Author
 
-Gunjan Puri
+Ragini Patewar
